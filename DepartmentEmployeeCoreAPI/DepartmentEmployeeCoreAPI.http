@@ -1,0 +1,6 @@
+@DepartmentEmployeeCoreAPI_HostAddress = http://localhost:5224
+
+GET {{DepartmentEmployeeCoreAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
