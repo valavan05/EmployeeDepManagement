@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="DepartmentEmployeeCoreAPI/DepartmentEmployeeCoreAPI.csproj" />
+  <Project Path="EmployeeDep.Controller.Test/EmployeeDep.Controller.Test.csproj" Id="d9b470d7-222f-404c-839e-20b483643dae" />
+  <Project Path="EmployeeDep.Repository.Test/EmployeeDep.Repository.Test.csproj" Id="aaa2fca4-2cc0-4f10-8570-4904837579e9" />
+  <Project Path="EmployeeDep.Service.Test/EmployeeDep.Service.Test.csproj" Id="1d95b8b6-6119-439a-a01c-ab6a9ac49591" />
 </Solution>
